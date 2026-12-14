@@ -74,9 +74,9 @@ public final class Raafio {
     <br/>
     <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxt,nodejs,express&perline=7" />
     <br/>
-    <img src="https://skillicons.dev/icons?i=mongodb,redis&perline=5" />
-    <br/>
     <img src="https://skillicons.dev/icons?i=git,github,docker,linux,idea&perline=9" />
+    <br/>
+    <img src="https://skillicons.dev/icons?i=mongodb,redis&perline=5" />
 </p>
 
 # 📫 Contact
