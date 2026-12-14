@@ -1,6 +1,5 @@
 
-<h3 align="center"> 🚀 Developer from Poland 🇵🇱 </h3> <p align="center"> ☕ Java • ⚛️ React & Next.js • 🌱 Spring Boot • 🎮 Minecraft Plugins • 📚 Learning FiveM & Lua </p>
-
+<h3 align="center"> 🚀 Developer from Poland 🇵🇱 </h3> <p align="center">
 ---
 
 ```java
