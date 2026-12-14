@@ -11,17 +11,12 @@ public final class Raafio {
 
     private String[] languages = {
         "Java",
-        "Lua",
         "JavaScript",
         "TypeScript",
         "SQL",
         "HTML",
         "CSS",
         "SCSS",
-    };
-
-    private String[] currentlyLearning = {
-        "Lua"
     };
 
     private String[] frontend = {
@@ -40,8 +35,6 @@ public final class Raafio {
         "Spring Boot",
         "Node.js",
         "Express.js",
-        "NestJS",
-        "JWT"
     };
 
     private String[] gamedev = {
@@ -49,15 +42,10 @@ public final class Raafio {
         "Spigot",
         "Paper",
         "Bukkit API",
-        "Plugin Development",
-        "FiveM (Learning)"
+        "Plugin Development"
     };
 
     private String[] databases = {
-        "PostgreSQL",
-        "MySQL",
-        "MariaDB",
-        "SQLite",
         "MongoDB",
         "Redis"
     };
@@ -67,11 +55,8 @@ public final class Raafio {
         "GitHub",
         "Docker",
         "Linux",
-        "VS Code",
-        "IntelliJ IDEA",
-        "WebStorm",
-        "Maven",
-        "Postman"
+        "Zed",
+        "IntelliJ IDEA"
     };
 
     public void introduce() {
@@ -87,13 +72,13 @@ public final class Raafio {
 # 💻 Tech Stack
 
 <p align="center">
-    <img src="https://skillicons.dev/icons?i=java,spring,lua,js,ts,html,css,tailwind&perline=8" />
+    <img src="https://skillicons.dev/icons?i=java,spring,js,ts,html,css,tailwind&perline=8" />
     <br/>
-    <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxt,nodejs,express,nestjs&perline=7" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxt,nodejs,express&perline=7" />
     <br/>
-    <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,redis&perline=5" />
+    <img src="https://skillicons.dev/icons?i=mongodb,redis&perline=5" />
     <br/>
-    <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,idea,webstorm,maven,postman&perline=9" />
+    <img src="https://skillicons.dev/icons?i=git,github,docker,linux,zed,idea&perline=9" />
 </p>
 
 # 📫 Contact
