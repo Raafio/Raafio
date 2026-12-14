@@ -1,6 +1,5 @@
 
 <h3 align="center"> 🚀 Developer from Poland 🇵🇱 </h3> <p align="center">
----
 
 ```java
 public final class Raafio {
@@ -77,7 +76,7 @@ public final class Raafio {
     <br/>
     <img src="https://skillicons.dev/icons?i=mongodb,redis&perline=5" />
     <br/>
-    <img src="https://skillicons.dev/icons?i=git,github,docker,linux,zed,idea&perline=9" />
+    <img src="https://skillicons.dev/icons?i=git,github,docker,linux,idea&perline=9" />
 </p>
 
 # 📫 Contact
